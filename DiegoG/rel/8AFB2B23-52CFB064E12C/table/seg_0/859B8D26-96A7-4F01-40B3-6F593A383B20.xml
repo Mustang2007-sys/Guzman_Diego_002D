@@ -1,0 +1,86 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="859B8D26-96A7-4F01-40B3-6F593A383B20" name="ESTRELLA">
+<createdBy>paty8</createdBy>
+<createdTime>2026-12-15 17:48:15 UTC</createdTime>
+<generatorID>080142A5-ED46-4485-BB11-3240FDCDE1A7</generatorID>
+<ownerDesignName>DiegoG</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="codigo" id="E4AADAB8-44DB-7D3C-1F4F-0206F25889D9">
+<createdBy>paty8</createdBy>
+<createdTime>2026-12-15 17:48:15 UTC</createdTime>
+<generatorID>74AAF28E-58FD-6DD1-F102-9531A3A1006D</generatorID>
+<ownerDesignName>DiegoG</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>7 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="FF01FD14-D81A-93CA-47B6-8CD637BB7BDA" referredColumn="295AD87F-44EF-E44C-BE71-28CFBC509DD1"/>
+</associations>
+</Column>
+<Column name="tipo_estrella" id="ABA12C84-F918-1AA8-16A9-B86D986A99A9">
+<createdBy>paty8</createdBy>
+<createdTime>2026-12-15 17:48:15 UTC</createdTime>
+<generatorID>2512451D-5591-B2E7-A614-EA0B09E66F11</generatorID>
+<ownerDesignName>DiegoG</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>25 CHAR</dataTypeSize>
+<ownDataTypeParameters>25 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="temperatura_kelvin" id="C2978546-2A50-31EA-43F9-2806EEC35EBC">
+<createdBy>paty8</createdBy>
+<createdTime>2026-12-15 17:48:15 UTC</createdTime>
+<generatorID>495CF791-D3E6-7613-0E76-74C12D0627DB</generatorID>
+<ownerDesignName>DiegoG</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT020</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="distancia_km" id="D48BC315-6AD2-560D-3E5F-E4A34C6A1AF8">
+<createdBy>paty8</createdBy>
+<createdTime>2026-12-15 17:48:15 UTC</createdTime>
+<generatorID>5B82F433-9018-E8D5-2C43-2758B7E9928F</generatorID>
+<ownerDesignName>DiegoG</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT020</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="7C3AC4F1-453C-7B43-2C39-3ABDD4DF0EE6" name="ESTRELLA_PK">
+<createdBy>paty8</createdBy>
+<createdTime>2026-12-15 17:48:15 UTC</createdTime>
+<generatorID>59F7E1C5-49A7-FEB6-AAF6-5B98FCE66265</generatorID>
+<ownerDesignName>DiegoG</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="E4AADAB8-44DB-7D3C-1F4F-0206F25889D9"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="3E6A6B11-EFB8-9D42-CFC6-94E95D8810D5" name="ESTRELLA_DESCUBRIMIENTO_FK">
+<createdBy>paty8</createdBy>
+<createdTime>2026-12-15 17:48:15 UTC</createdTime>
+<generatorID>F5EB41B6-65F5-06C0-6085-C6104BF8981C</generatorID>
+<ownerDesignName>DiegoG</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="E4AADAB8-44DB-7D3C-1F4F-0206F25889D9"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

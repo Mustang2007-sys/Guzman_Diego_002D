@@ -1,0 +1,82 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Diagram class="oracle.dbtools.crest.swingui.relational.DPVRelational" name="Relational_1" id="A0100C9F-58F4-D161-6527-150CA36314C5">
+<createdBy>paty8</createdBy>
+<modifiedBy>paty8</modifiedBy>
+<createdTime>2026-12-15 17:21:36 UTC</createdTime>
+<autoRoute>false</autoRoute>
+<boxInbox>true</boxInbox>
+<showLegend>false</showLegend>
+<showLabels>false</showLabels>
+<showRelAttributes>false</showRelAttributes>
+<gridEnabled>false</gridEnabled>
+<showGrid>false</showGrid>
+<diagramColor>-1</diagramColor>
+<display>false</display>
+<notation>1</notation>
+<objectViews>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="2A59D001-8999-F84A-F1D3-1FE42C438544" otype="Table" vid="38841202-F50F-C4C0-740F-BF5EF10F641D">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="1094" y="142" width="242" height="176"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="2B875FBF-A59E-83B4-E790-F8A92F5321EB" otype="Table" vid="4D864AE3-77DB-1661-1184-5938CECFD32F">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="83" y="128" width="473" height="388"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="859B8D26-96A7-4F01-40B3-6F593A383B20" otype="Table" vid="6494DC76-719D-D1F3-5734-9FAA9E565116">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="1079" y="360" width="250" height="154"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="BFB5873C-5125-FF17-6C59-30510AEBE078" otype="Table" vid="6498FACE-1CD6-89DA-ED6E-0D4A7B45058F">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="819" y="326" width="234" height="157"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.relational.TVTable" oid="F10F5AD5-40C4-C3A7-F299-B5827334B432" otype="Table" vid="BB78095A-4AC6-EEED-86A9-392FB9FD2D12">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="806" y="76" width="531" height="503"/>
+</OView>
+</objectViews>
+<connectors>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="1FD472BD-4578-B286-7BEE-960DFBFDB504" otype="FKIndexAssociation" vid_source="BB78095A-4AC6-EEED-86A9-392FB9FD2D12" vid_target="6498FACE-1CD6-89DA-ED6E-0D4A7B45058F">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="1337" y="404"/>
+<point x="819" y="404"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="762F48AB-F3F1-553C-CCCB-24E67BCF01C7" otype="FKIndexAssociation" vid_source="BB78095A-4AC6-EEED-86A9-392FB9FD2D12" vid_target="38841202-F50F-C4C0-740F-BF5EF10F641D">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="1337" y="230"/>
+<point x="1094" y="230"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="EBC8ABA1-BAF6-FAC0-3C2E-4880D773D406" otype="FKIndexAssociation" vid_source="4D864AE3-77DB-1661-1184-5938CECFD32F" vid_target="BB78095A-4AC6-EEED-86A9-392FB9FD2D12">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="556" y="322"/>
+<point x="806" y="322"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.relational.TVFKRelation" oid="FF01FD14-D81A-93CA-47B6-8CD637BB7BDA" otype="FKIndexAssociation" vid_source="BB78095A-4AC6-EEED-86A9-392FB9FD2D12" vid_target="6494DC76-719D-D1F3-5734-9FAA9E565116">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<points>
+<point x="1337" y="437"/>
+<point x="1079" y="437"/>
+</points>
+</Connector>
+</connectors>
+<arcs>
+<Arc class="oracle.dbtools.crest.swingui.relational.TVFKArc" oid="B69A8CBE-B534-3E05-9397-99AC4CC3D671" otype="FKArc" vid="0217CE7E-C08C-B75D-84F9-B982670F2387">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="786" y="56" width="571" height="543"/>
+</Arc>
+</arcs>
+</Diagram>

@@ -1,0 +1,100 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="F10F5AD5-40C4-C3A7-F299-B5827334B432" name="DESCUBRIMIENTO">
+<createdBy>paty8</createdBy>
+<createdTime>2026-12-15 17:48:15 UTC</createdTime>
+<generatorID>1B77B0B3-F63F-EDCA-78DD-86735D920AB4</generatorID>
+<ownerDesignName>DiegoG</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="codigo" id="295AD87F-44EF-E44C-BE71-28CFBC509DD1">
+<createdBy>paty8</createdBy>
+<createdTime>2026-12-15 17:48:15 UTC</createdTime>
+<generatorID>74AAF28E-58FD-6DD1-F102-9531A3A1006D</generatorID>
+<ownerDesignName>DiegoG</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>7 CHAR</dataTypeSize>
+<ownDataTypeParameters>7 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nombre" id="72E5E806-960C-97AA-2923-4951CD4AB0B0">
+<createdBy>paty8</createdBy>
+<createdTime>2026-12-15 17:48:15 UTC</createdTime>
+<generatorID>9FD21C3E-5DA2-6745-FCFC-C08395900393</generatorID>
+<ownerDesignName>DiegoG</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fecha_creacion" id="D76582EE-24A6-72EA-5BB0-D28D1880ECF7">
+<createdBy>paty8</createdBy>
+<createdTime>2026-12-15 17:48:15 UTC</createdTime>
+<generatorID>664D8AA3-9E85-68AA-A1B0-27B930889F26</generatorID>
+<ownerDesignName>DiegoG</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="estado" id="E65A5B59-961B-FF51-8B92-821FF11CF27A">
+<createdBy>paty8</createdBy>
+<createdTime>2026-12-15 17:48:15 UTC</createdTime>
+<generatorID>1A9E6DA4-21C2-6C44-411A-3E86FA94AAAC</generatorID>
+<ownerDesignName>DiegoG</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30 CHAR</dataTypeSize>
+<ownDataTypeParameters>30 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="EMPLEADO_rut" id="93B3F444-20D7-0211-6CF6-AD110390F667">
+<createdBy>paty8</createdBy>
+<createdTime>2026-12-15 17:48:15 UTC</createdTime>
+<generatorID>D248650B-DDB1-7BE6-A14B-20B14078E9AE</generatorID>
+<ownerDesignName>DiegoG</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>12 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="EBC8ABA1-BAF6-FAC0-3C2E-4880D773D406" referredColumn="66358C5F-B4F5-3B4B-46B6-27F1D3A874F6"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="77D4DA35-BC76-8AA0-8C21-E4B456558875" name="DESCUBRIMIENTO_PK">
+<createdBy>paty8</createdBy>
+<createdTime>2026-12-15 17:48:15 UTC</createdTime>
+<generatorID>59F7E1C5-49A7-FEB6-AAF6-5B98FCE66265</generatorID>
+<ownerDesignName>DiegoG</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="295AD87F-44EF-E44C-BE71-28CFBC509DD1"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="FAEA312B-8F96-7B81-7F78-4FD77EEFF533" name="DESCUBRIMIENTO_EMPLEADO_FK">
+<createdBy>paty8</createdBy>
+<createdTime>2026-12-15 17:48:15 UTC</createdTime>
+<generatorID>BA0278C9-9D94-2C35-8473-C7867DF0D50D</generatorID>
+<ownerDesignName>DiegoG</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="93B3F444-20D7-0211-6CF6-AD110390F667"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

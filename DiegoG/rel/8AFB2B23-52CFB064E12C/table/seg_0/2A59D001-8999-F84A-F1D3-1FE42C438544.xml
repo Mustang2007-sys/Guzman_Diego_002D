@@ -1,0 +1,87 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="2A59D001-8999-F84A-F1D3-1FE42C438544" name="GALAXIA">
+<createdBy>paty8</createdBy>
+<createdTime>2026-12-15 17:48:15 UTC</createdTime>
+<generatorID>9E49C83E-1CA1-E9C0-7058-64DDF6B27EE5</generatorID>
+<ownerDesignName>DiegoG</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="codigo" id="245AA810-CC12-6CA3-E568-C4FB721C6254">
+<createdBy>paty8</createdBy>
+<createdTime>2026-12-15 17:48:15 UTC</createdTime>
+<generatorID>74AAF28E-58FD-6DD1-F102-9531A3A1006D</generatorID>
+<ownerDesignName>DiegoG</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>7 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="762F48AB-F3F1-553C-CCCB-24E67BCF01C7" referredColumn="295AD87F-44EF-E44C-BE71-28CFBC509DD1"/>
+</associations>
+</Column>
+<Column name="tipo_galaxia" id="77B629C2-E3C3-E980-4940-1A0E427EB991">
+<createdBy>paty8</createdBy>
+<createdTime>2026-12-15 17:48:15 UTC</createdTime>
+<generatorID>3F797B55-325C-C1AA-9FC2-949FFF7BA134</generatorID>
+<ownerDesignName>DiegoG</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>25 CHAR</dataTypeSize>
+<ownDataTypeParameters>25 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="distancia_mpc" id="8EEB8B71-4FA9-047B-9EAA-AEB34BB5012C">
+<createdBy>paty8</createdBy>
+<createdTime>2026-12-15 17:48:15 UTC</createdTime>
+<generatorID>CC139405-1289-712C-E0CB-AC495D3F41BC</generatorID>
+<ownerDesignName>DiegoG</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT020</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="cantidad_estrellas" id="D8DEC2EE-B610-8744-E76E-2D9976ABE87E">
+<createdBy>paty8</createdBy>
+<createdTime>2026-12-15 17:48:15 UTC</createdTime>
+<generatorID>C4557427-6689-D568-3AC8-C07D8F87AF32</generatorID>
+<ownerDesignName>DiegoG</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>16</dataTypePrecision>
+<ownDataTypeParameters>,16,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="97BFBE63-BA46-A643-FA35-FD6E4C11CF90" name="GALAXIA_PK">
+<createdBy>paty8</createdBy>
+<createdTime>2026-12-15 17:48:15 UTC</createdTime>
+<generatorID>59F7E1C5-49A7-FEB6-AAF6-5B98FCE66265</generatorID>
+<ownerDesignName>DiegoG</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="245AA810-CC12-6CA3-E568-C4FB721C6254"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="DB98F5D0-4593-57F2-AE95-C68443BE1820" name="GALAXIA_DESCUBRIMIENTO_FK">
+<createdBy>paty8</createdBy>
+<createdTime>2026-12-15 17:48:15 UTC</createdTime>
+<generatorID>A8CA5F6C-0376-6982-291E-B7CA228CE837</generatorID>
+<ownerDesignName>DiegoG</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="245AA810-CC12-6CA3-E568-C4FB721C6254"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

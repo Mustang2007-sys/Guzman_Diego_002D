@@ -1,0 +1,100 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="1B77B0B3-F63F-EDCA-78DD-86735D920AB4" name="DESCUBRIMIENTO">
+<createdBy>paty8</createdBy>
+<createdTime>2026-12-15 17:10:19 UTC</createdTime>
+<ownerDesignName>DiegoG</ownerDesignName>
+<engineerTo>
+<item key="8AFB2B23-4A8D-4112-06DE-52CFB064E12C" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="codigo" id="74AAF28E-58FD-6DD1-F102-9531A3A1006D">
+<createdBy>paty8</createdBy>
+<createdTime>2026-12-15 17:10:27 UTC</createdTime>
+<ownerDesignName>DiegoG</ownerDesignName>
+<engineerTo>
+<item key="8AFB2B23-4A8D-4112-06DE-52CFB064E12C" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>7 CHAR</dataTypeSize>
+<ownDataTypeParameters>7 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nombre" id="9FD21C3E-5DA2-6745-FCFC-C08395900393">
+<createdBy>paty8</createdBy>
+<createdTime>2026-12-15 17:10:44 UTC</createdTime>
+<ownerDesignName>DiegoG</ownerDesignName>
+<engineerTo>
+<item key="8AFB2B23-4A8D-4112-06DE-52CFB064E12C" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fecha_creacion" id="664D8AA3-9E85-68AA-A1B0-27B930889F26">
+<createdBy>paty8</createdBy>
+<createdTime>2026-12-15 17:11:04 UTC</createdTime>
+<ownerDesignName>DiegoG</ownerDesignName>
+<engineerTo>
+<item key="8AFB2B23-4A8D-4112-06DE-52CFB064E12C" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="estado" id="1A9E6DA4-21C2-6C44-411A-3E86FA94AAAC">
+<createdBy>paty8</createdBy>
+<createdTime>2026-12-15 17:11:22 UTC</createdTime>
+<ownerDesignName>DiegoG</ownerDesignName>
+<engineerTo>
+<item key="8AFB2B23-4A8D-4112-06DE-52CFB064E12C" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30 CHAR</dataTypeSize>
+<ownDataTypeParameters>30 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="rut" id="D248650B-DDB1-7BE6-A14B-20B14078E9AE">
+<createdBy>paty8</createdBy>
+<createdTime>2026-12-15 17:22:07 UTC</createdTime>
+<generatorID>BA0278C9-9D94-2C35-8473-C7867DF0D50D</generatorID>
+<ownerDesignName>DiegoG</ownerDesignName>
+<engineerTo>
+<item key="8AFB2B23-4A8D-4112-06DE-52CFB064E12C" value="true"/>
+</engineerTo>
+<referedAttribute>79A4D48C-3609-B02F-A650-EDEE0DF16AF1</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>12 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="59F7E1C5-49A7-FEB6-AAF6-5B98FCE66265" name="DESCUBRIMIENTO PK">
+<createdBy>paty8</createdBy>
+<createdTime>2026-12-15 17:10:34 UTC</createdTime>
+<ownerDesignName>DiegoG</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="8AFB2B23-4A8D-4112-06DE-52CFB064E12C" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>74AAF28E-58FD-6DD1-F102-9531A3A1006D</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

@@ -1,0 +1,76 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Diagram class="oracle.dbtools.crest.swingui.logical.DPVLogical" name="Logical" id="011F4D9A-B214-9D5E-FC49-5F8CC4386240">
+<createdBy>paty8</createdBy>
+<modifiedBy>paty8</modifiedBy>
+<createdTime>2026-12-15 17:09:19 UTC</createdTime>
+<autoRoute>false</autoRoute>
+<boxInbox>true</boxInbox>
+<showLegend>false</showLegend>
+<showLabels>true</showLabels>
+<showRelAttributes>false</showRelAttributes>
+<gridEnabled>false</gridEnabled>
+<showGrid>false</showGrid>
+<diagramColor>-1</diagramColor>
+<display>false</display>
+<notation>1</notation>
+<objectViews>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="080142A5-ED46-4485-BB11-3240FDCDE1A7" otype="Entity" vid="1420D4D4-ADAD-3CD1-54E0-D4DEE016A4A5">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="1079" y="360" width="202" height="149"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="1B77B0B3-F63F-EDCA-78DD-86735D920AB4" otype="Entity" vid="F88BAEC2-3E04-496C-888E-53D0B9F99749">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="806" y="76" width="531" height="503"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="979489E1-9555-A954-E6C8-CA3FE255AFBA" otype="Entity" vid="47F641B8-ABEA-2D68-DE47-257C2F042DA7">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="820" y="321" width="202" height="160"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="9E49C83E-1CA1-E9C0-7058-64DDF6B27EE5" otype="Entity" vid="30CE9AB3-755E-C151-50BF-447D0B7E277D">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="1104" y="125" width="200" height="185"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="A6EF5474-EEB9-79D9-7CCA-6378D8B95020" otype="Entity" vid="6E20752C-004C-AC6D-C939-9C6024D650AE">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="83" y="128" width="473" height="388"/>
+</OView>
+</objectViews>
+<connectors>
+<Connector class="oracle.dbtools.crest.swingui.logical.TVInheritanceRelation" oid="A8CA5F6C-0376-6982-291E-B7CA228CE837" otype="Hierarchy relation" vid_source="F88BAEC2-3E04-496C-888E-53D0B9F99749" vid_target="30CE9AB3-755E-C151-50BF-447D0B7E277D">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-65536</backgroundColor>
+<lineWidth>1</lineWidth>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.logical.TVInheritanceRelation" oid="B20B2231-4C4A-7EE1-C2CC-A283BA3310CC" otype="Hierarchy relation" vid_source="F88BAEC2-3E04-496C-888E-53D0B9F99749" vid_target="47F641B8-ABEA-2D68-DE47-257C2F042DA7">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-65536</backgroundColor>
+<lineWidth>1</lineWidth>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.logical.TVRelation" oid="BA0278C9-9D94-2C35-8473-C7867DF0D50D" otype="Relation" vid_source="6E20752C-004C-AC6D-C939-9C6024D650AE" vid_target="F88BAEC2-3E04-496C-888E-53D0B9F99749">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<sourceLabel class="oracle.dbtools.crest.model.design.Label">
+<site>0</site>
+<labelBounds x="566" y="292" width="185" height="30"/>
+<noBackgroundColor>true</noBackgroundColor>
+<noForegroundColor>true</noForegroundColor>
+</sourceLabel>
+<targetLabel class="oracle.dbtools.crest.model.design.Label">
+<site>2</site>
+<labelBounds x="642" y="325" width="158" height="30"/>
+<noBackgroundColor>true</noBackgroundColor>
+<noForegroundColor>true</noForegroundColor>
+</targetLabel>
+<points>
+<point x="556" y="322"/>
+<point x="806" y="322"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.logical.TVInheritanceRelation" oid="F5EB41B6-65F5-06C0-6085-C6104BF8981C" otype="Hierarchy relation" vid_source="F88BAEC2-3E04-496C-888E-53D0B9F99749" vid_target="1420D4D4-ADAD-3CD1-54E0-D4DEE016A4A5">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-65536</backgroundColor>
+<lineWidth>1</lineWidth>
+</Connector>
+</connectors>
+</Diagram>

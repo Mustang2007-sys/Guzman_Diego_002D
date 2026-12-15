@@ -1,0 +1,22 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="EMPLEADO_DESCUBRIMIENTO" directorySegmentName="seg_0" id="BA0278C9-9D94-2C35-8473-C7867DF0D50D">
+<createdBy>paty8</createdBy>
+<createdTime>2026-12-15 17:22:07 UTC</createdTime>
+<ownerDesignName>DiegoG</ownerDesignName>
+<engineerTo>
+<item key="8AFB2B23-4A8D-4112-06DE-52CFB064E12C" value="true"/>
+</engineerTo>
+<sourcePk>E49D2398-DD29-BE29-A51F-954219C58EE4</sourcePk>
+<targetPk>59F7E1C5-49A7-FEB6-AAF6-5B98FCE66265</targetPk>
+<identifying>false</identifying>
+<nameOnSource>puede hacer varios descubrimientos</nameOnSource>
+<nameOnTarget>puede ser descubierto por uno</nameOnTarget>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>A6EF5474-EEB9-79D9-7CCA-6378D8B95020</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>1B77B0B3-F63F-EDCA-78DD-86735D920AB4</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>
