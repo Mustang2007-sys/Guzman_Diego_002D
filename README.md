@@ -19,3 +19,8 @@ Instrucciones de Ejecución
 1. Iniciar los servicios de Apache y MySQL en XAMPP
 2. Crear la base de datos observatorio_oaas en phpMyAdmin e importar el archivo observatorio_oaas.sql
 3. Abrir el proyecto en IntelliJ IDEA, recargar las dependencias de Maven (pom.xml) y ejecutar la clase Main.java (o el comando mvn clean javafx:run)
+## Archivos Adjuntos
+
+repositorio incluye el script 
+
+observatorio_oaas.sql y el diseño MER (DiegoG.dmd)
